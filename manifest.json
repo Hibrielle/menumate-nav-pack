@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "name": "Navigation Pack",
+  "author": "Hibrielle",
+  "description": "Type or paste a path and jump straight there in Finder — the address bar Finder never had. A reference MenuMate extension pack (scripts only, no app changes).",
+  "icon": "signpost.right",
+  "actions": [
+    {
+      "id": "go-to-path",
+      "title": "Go to Path…",
+      "icon": "arrow.right.to.line",
+      "script": "actions/go-to-path.zsh",
+      "targets": "container",
+      "placement": "topLevel",
+      "timeoutSeconds": 300
+    },
+    {
+      "id": "go-to-clipboard",
+      "title": "Go to Clipboard Path",
+      "icon": "doc.on.clipboard",
+      "script": "actions/go-to-clipboard.zsh",
+      "targets": "container",
+      "placement": "topLevel"
+    }
+  ]
+}
